@@ -1,10 +1,6 @@
 name: Tag Release
 
 on:
-  pull_request:
-    types: [closed]
-    branches:
-      - master
 
 permissions:
   contents: write
